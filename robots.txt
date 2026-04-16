@@ -1,0 +1,24 @@
+# robots.txt for VulnShop
+# VULNERABILITY: Information disclosure - reveals sensitive paths
+# FLAG{robots_txt_info_leaked}
+
+User-agent: *
+
+# Admin panel - do not index
+Disallow: /admin/
+Disallow: /admin/index.php
+Disallow: /admin/command.php
+Disallow: /admin/upload.php
+Disallow: /admin/users.php
+
+# Uploads directory
+Disallow: /uploads/
+Disallow: /uploads/flag.txt
+
+# Include files
+Disallow: /includes/
+Disallow: /includes/config.php
+Disallow: /includes/db.php
+
+# Database file
+Disallow: /db.sql

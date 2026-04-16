@@ -1,0 +1,7 @@
+# VULNERABILITY: Directory listing is enabled in this directory
+# This .htaccess enables directory browsing (Apache)
+Options +Indexes
+
+# Allow all file types to be executed (including PHP)
+# VULNERABILITY: This allows uploaded PHP shells to execute
+AddHandler application/x-httpd-php .php .phtml .php5

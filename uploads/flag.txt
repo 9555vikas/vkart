@@ -1,0 +1,12 @@
+================================================================
+  CONGRATULATIONS! You found a hidden flag!
+  
+  FLAG{directory_listing_exposed}
+  
+  This flag was discovered by browsing the /uploads/
+  directory, which has directory listing enabled.
+  
+  Vulnerability: Misconfigured Directory Listing
+  Difficulty: Hard
+  Points: 200
+================================================================
