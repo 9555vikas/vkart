@@ -54,17 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['upload_file'])) {
     }
 }
 
-// List uploaded files
-$uploaded_files = [];
-$upload_dir = __DIR__ . '/../uploads/';
-if (is_dir($upload_dir)) {
-    $files = scandir($upload_dir);
-    foreach ($files as $f) {
-        if ($f !== '.' && $f !== '..' && $f !== '.htaccess') {
-            $uploaded_files[] = $f;
-        }
-    }
-}
+// The uploaded files list generation was removed for security reasons.
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -115,22 +105,7 @@ if (is_dir($upload_dir)) {
             </div>
 
             <div class="col-md-6">
-                <div class="profile-card">
-                    <h5 class="fw-bold mb-3">Uploaded Files</h5>
-                    <?php if (count($uploaded_files) > 0): ?>
-                        <div class="list-group">
-                            <?php foreach ($uploaded_files as $f): ?>
-                                <a href="/uploads/<?php echo $f; ?>" target="_blank"
-                                   class="list-group-item list-group-item-action"
-                                   style="background: transparent; border-color: var(--card-border); color: var(--text-primary);">
-                                    <i class="bi bi-file-earmark me-2"></i><?php echo htmlspecialchars($f); ?>
-                                </a>
-                            <?php endforeach; ?>
-                        </div>
-                    <?php else: ?>
-                        <p class="text-muted">No files uploaded yet.</p>
-                    <?php endif; ?>
-                </div>
+                <!-- Uploaded files section removed for security reasons -->
             </div>
         </div>
     </div>
